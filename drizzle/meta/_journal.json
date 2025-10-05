@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1756911958888,
+      "tag": "0000_fancy_liz_osborn",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1756911983528,
+      "tag": "0001_tidy_satana",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1756913532991,
+      "tag": "0002_shocking_roxanne_simpson",
+      "breakpoints": true
+    }
+  ]
+}
